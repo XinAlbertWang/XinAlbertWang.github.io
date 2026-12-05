@@ -27,7 +27,7 @@ const USER_CONFIG = {
       "links": {
         "PDF": "papers/convex-order-and-moment-persuasion.pdf?v=20261108",
         "arXiv": "https://arxiv.org/abs/2609.13696",
-        "Slides (PDF)": "presentations/convex-order-and-moment-persuasion-slides.pdf?v=20261205"
+        "Slides (PDF)": "presentations/convex-order-and-moment-persuasion-slides.pdf?v=20261205-2c24b1e6"
       }
     }
   ],
